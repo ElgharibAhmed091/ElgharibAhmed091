@@ -18,6 +18,7 @@ ITI-trained (.NET Backend Track) · B.Sc. Computer & Information Sciences, Manso
 ## 👨‍💻 About Me
 
 - 🎯 Focused on **backend development** with ASP.NET Core Web API and MVC
+- 💼 **Freelance Software Developer** since 12/2025, delivering client projects such as [Fish Man](https://elgharibahmed091.github.io/fishman-website/) (live) and TraineeGo
 - 🛠️ Built **7 end-to-end systems** in healthcare, e-commerce, internships, restaurants, cinema and car sales
 - 🔐 Experienced with **JWT, ASP.NET Identity, role-based authorization** and **Stripe** payments
 - 🤖 Integrated AI services: **Hugging Face** and **Google Gemini**
@@ -66,10 +67,10 @@ ITI-trained (.NET Backend Track) · B.Sc. Computer & Information Sciences, Manso
 | Project | What it does | Stack |
 |---|---|---|
 | 🛒 **[ECommercePro API](https://github.com/ElgharibAhmed091/EcommerceProjectApi)** | RESTful e-commerce backend with cart, orders, ratings and Stripe payments | ASP.NET Core Web API · EF Core · JWT · Stripe |
-| 🎓 **[TraineeGo](https://github.com/ElgharibAhmed091/traineego-platform)** | Internship platform connecting students and companies, with scheduled auto-rejection | Node.js · Express · Supabase · JWT |
+| 🎓 **[TraineeGo](https://github.com/ElgharibAhmed091/traineego-platform)** *(Freelance client)* | Internship platform connecting students and companies, with scheduled auto-rejection | Node.js · Express · Supabase · JWT |
 | 🎬 **[Cinema Management System](https://github.com/ElgharibAhmed091/Cinema)** | Full-stack cinema system with admin dashboards and online ticket payments | ASP.NET Core MVC · EF Core · Identity · Stripe |
 | 🚗 **[Car Sales System](https://github.com/ElgharibAhmed091/Car)** | Car listings, cart, orders and admin dashboard | ASP.NET Core MVC · EF Core · Identity · Stripe |
-| 🐟 **[Fish Man](https://github.com/ElgharibAhmed091/fishman-website)** | Arabic seafood restaurant website with menu, cart, WhatsApp ordering and admin dashboard | HTML · CSS · JavaScript · Python |
+| 🐟 **[Fish Man](https://elgharibahmed091.github.io/fishman-website/)** *(Freelance client · [Live](https://elgharibahmed091.github.io/fishman-website/))* | Arabic seafood restaurant website with menu, cart, WhatsApp ordering and a FastAPI admin backend | HTML · CSS · JavaScript · Python · FastAPI |
 | 🤖 **[Smart Arabic AI Chatbot](https://github.com/ElgharibAhmed091/BookAI-Card.)** | Arabic text & voice chatbot with a custom knowledge base | Node.js · Express · Google Gemini |
 | 🩺 **Mediva** *(Graduation Project, A+)* | AI-assisted chronic disease management platform | ASP.NET Core Web API · FastAPI · Hugging Face |
 
