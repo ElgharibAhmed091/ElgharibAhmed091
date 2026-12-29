@@ -13,12 +13,12 @@ ITI-trained (.NET Backend Track) · B.Sc. Computer & Information Sciences, Manso
 
 ## 🛠 Tech Stack
 
-**Backend:** C# · ASP.NET Core Web API · ASP.NET Core MVC · .NET 8 · Entity Framework Core · LINQ · AutoMapper
-**Database:** SQL Server · EF Core Migrations
-**Security:** JWT · ASP.NET Identity · Role-Based Authorization
-**Integrations:** Stripe · Hugging Face · Google Gemini · Python FastAPI
-**Front-end:** HTML · CSS · JavaScript · jQuery · Bootstrap
-**Tools:** Git · GitHub · Swagger · Postman · Visual Studio
+- **Backend:** C# · ASP.NET Core Web API · ASP.NET Core MVC · .NET 8 · Entity Framework Core · LINQ · AutoMapper
+- **Database:** SQL Server · EF Core Migrations
+- **Security:** JWT · ASP.NET Identity · Role-Based Authorization
+- **Integrations:** Stripe · Hugging Face · Google Gemini · Python FastAPI
+- **Front-end:** HTML · CSS · JavaScript · jQuery · Bootstrap
+- **Tools:** Git · GitHub · Swagger · Postman · Visual Studio
 
 ---
 
