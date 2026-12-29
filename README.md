@@ -31,7 +31,3 @@ ITI-trained (.NET Backend Track) · B.Sc. Computer & Information Sciences, Manso
 | [Car Sales System](https://github.com/ElgharibAhmed091/Car) | Car listings, cart, orders and admin dashboard | ASP.NET Core MVC, EF Core, Identity, Stripe |
 | [Smart Arabic AI Chatbot](https://github.com/ElgharibAhmed091/BookAI-Card.) | Arabic text & voice chatbot with a custom knowledge base | Node.js, Express, Google Gemini |
 | Mediva (Graduation Project, A+) | AI-assisted chronic disease management platform | ASP.NET Core Web API, FastAPI, Hugging Face |
-
----
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ElgharibAhmed091&show_icons=true&hide_border=true)
